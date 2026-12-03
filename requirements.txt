@@ -1,0 +1,16 @@
+torch
+transformers
+accelerate
+datasets
+peft
+trl
+bitsandbytes
+sacrebleu
+numpy
+pandas
+tqdm
+unbabel-comet
+chromadb
+sentence-transformers
+pymupdf
+langchain-text-splitters

@@ -1,0 +1,10 @@
+{
+  "comet_model": "Unbabel/wmt22-comet-da",
+  "num_examples": 200,
+  "system_score": 0.8293287721276283,
+  "batch_size": 8,
+  "device": "cuda",
+  "source_file": "C:\\Users\\Metin\\OneDrive\\Masaüstü\\llmdsd_final_project\\task1_lora\\results\\translations\\sources.txt",
+  "mt_file": "C:\\Users\\Metin\\OneDrive\\Masaüstü\\llmdsd_final_project\\task1_lora\\results\\translations\\lora_outputs.txt",
+  "reference_file": "C:\\Users\\Metin\\OneDrive\\Masaüstü\\llmdsd_final_project\\task1_lora\\results\\translations\\references.txt"
+}

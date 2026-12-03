@@ -1,0 +1,23 @@
+# Yerel ortam ve geçici dosyalar
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+tempCodeRunnerFile.py
+
+# Data
+/task1_lora/data/
+/task2_rag_qa/data/
+
+# Model weights and training status
+/task1_lora/results/**/checkpoint-*/
+/task1_lora/results/**/final_adapter/
+
+# Reproducible RAG intermediate outputs
+/task2_rag_qa/outputs/history_chunks.jsonl
+/task2_rag_qa/outputs/history_clean_blocks.jsonl
+/task2_rag_qa/outputs/history_skipped_blocks.jsonl
+/task2_rag_qa/vector_db/
